@@ -21,7 +21,7 @@ for (var i = 0; i < buttons.length; i++) {
   bar.className = 'progress';
   document.body.appendChild(bar);
   var links = document.querySelectorAll('nav a');
-  var ids = ['packs', 'etapes', 'faq', 'contact'];
+  var ids = ['guide', 'packs', 'etapes', 'faq', 'rdv', 'contact'];
   var ticking = false;
   function onScroll() {
     var y = window.pageYOffset || root.scrollTop;
